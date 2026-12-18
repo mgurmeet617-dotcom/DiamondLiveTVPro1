@@ -1,0 +1,17 @@
+# Diamond Live TV Pro — GitHub Actions Build
+
+## GitHub par upload karke APK banana
+
+1. GitHub.com par sign in karein.
+2. `New repository` banayein. Naam: `DiamondLiveTVPro` (Public ya Private).
+3. Is ZIP ko extract karein. **ZIP ke andar jo files/folders hain unko repository ke root mein upload karein** — `app`, `gradle`, `gradlew`, `settings.gradle.kts`, `build.gradle.kts` aur `.github` sab root level par hon.
+4. GitHub repository mein `Add file` → `Upload files` se extracted project ke contents upload karein. `.github/workflows/android.yml` bhi upload hona chahiye.
+5. `Commit changes` dabayein.
+6. Repository ke `Actions` tab mein `Build Android APK` workflow khud start hoga. Ya `Actions` → `Build Android APK` → `Run workflow` dabayein.
+7. Build successful hone par run kholein, neeche `Artifacts` mein `DiamondLiveTVPro-debug-apk` download karein. ZIP artifact extract karne par `app-debug.apk` milega.
+
+## Dhyan dein
+- Build ke liye GitHub Actions JDK 17 aur Android SDK 36 install karta hai.
+- `local.properties` jaan-boojhkar include nahi ki gayi; usmein computer-specific SDK path hota hai.
+- Yeh workflow **debug APK** banata hai, Play Store release ke liye signed release build alag se set up karna hota hai.
+- GitHub build successful hona APK ke andar diye gaye har IPTV stream ke chalne ki guarantee nahi deta. Streams ki availability aur usage rights unke providers par depend karte hain.
